@@ -1,0 +1,8 @@
+{
+  "name": "Student Task Manager",
+  "description": "A clean, responsive Student Task Manager web application for organizing academic tasks, deadlines, and priorities with browser Local Storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
